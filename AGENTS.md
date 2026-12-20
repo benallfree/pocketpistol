@@ -74,4 +74,4 @@ Public subscribe, preferences and archive pages; `pp_settings`; real admin scree
 
 ## Plans
 
-Plans and roadmap live outside this repo, in the private repo `benallfree/ben` under `docs/pocketpistol/` (locally `/Volumes/Code/repos/root/docs/pocketpistol/`). Check there before starting a feature, and write new plans there, not here.
+Plans live in a private maintainer repo.
